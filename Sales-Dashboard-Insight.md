@@ -1,5 +1,7 @@
 Here is my in-depth insight on my finding using the dataset on Kaggle comparing sales from 2017 to 2018
 
+here is the dataset that I used (https://github.com/EricOthman/PortfolioProjects/blob/d6d9f75dad7566bc452e454a870f2d4dc3e256cb/Sales%20Dataset.xls)
+
 Questions to Answer
 1)	What are the Top 3 products
 2)	What is the Sales trend 
