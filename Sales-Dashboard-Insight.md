@@ -8,9 +8,9 @@ Questions to Answer
 ### Top 3 Products:
 
 Based on the dataset, the top 3 products by sales are;
-a.	Canon imageClass 2200 Advanced Copier – 61,600 sales
-b.	Hewlett Packard Laser Jet 3310 Copier – 22,500 sales
-c.	GBC Ibimaster 500 Manual ProClick Binding System – 20,000
+* Canon imageClass 2200 Advanced Copier – 61,600 sales
+* Hewlett Packard Laser Jet 3310 Copier – 22,500 sales
+* GBC Ibimaster 500 Manual ProClick Binding System – 20,000
 
 ![Screenshot 2023-04-21 at 4 14 14 PM](https://user-images.githubusercontent.com/129790469/233747522-5c051ae5-1443-45f6-bf59-ce82e4d353e5.png)
 
